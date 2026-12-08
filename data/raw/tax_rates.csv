@@ -1,0 +1,11 @@
+effective_date,fuel_type,otv_try,kdv_rate,note
+2023-07-10,benzin,2.5265,0.2000,KDV orani %18 den %20 ye cikarildi
+2023-07-10,motorin,2.0559,0.2000,KDV orani %18 den %20 ye cikarildi
+2023-07-16,benzin,7.5265,0.2000,Cumhurbaskani Karari ile 5 TL OTV artisi
+2023-07-16,motorin,7.0559,0.2000,Cumhurbaskani Karari ile 5 TL OTV artisi
+2024-01-03,benzin,9.4533,0.2000,6 aylik YI-UFE (%25.60) OTV guncellemesi
+2024-01-03,motorin,8.8622,0.2000,6 aylik YI-UFE (%25.60) OTV guncellemesi
+2024-07-03,benzin,11.2957,0.2000,6 aylik YI-UFE (%19.49) OTV guncellemesi
+2024-07-03,motorin,10.5894,0.2000,6 aylik YI-UFE (%19.49) OTV guncellemesi
+2025-01-01,benzin,11.9734,0.2000,Cumhurbaskani Karari ile %6 OTV artisi
+2025-01-01,motorin,11.2248,0.2000,Cumhurbaskani Karari ile %6 OTV artisi

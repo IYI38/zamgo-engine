@@ -1,0 +1,317 @@
+{
+  "benzin": {
+    "fuel_type": "benzin",
+    "test_days": 1050,
+    "date_range": "2022-11-28 -> 2026-12-04",
+    "naive_accuracy_pct": 75.62,
+    "fold_mean_auc_zam": 0.8162,
+    "fold_mean_auc_indirim": 0.8539,
+    "fold_mean_auc_avg": 0.835,
+    "pooled_auc_zam": 0.795,
+    "pooled_auc_indirim": 0.8368,
+    "tiers": {
+      "high_confidence": {
+        "threshold": 0.65,
+        "accuracy_pct": 76.57,
+        "confusion_matrix_ind_sab_zam": [
+          [
+            15,
+            101,
+            0
+          ],
+          [
+            6,
+            778,
+            10
+          ],
+          [
+            3,
+            126,
+            11
+          ]
+        ],
+        "zam": {
+          "actual": 140,
+          "predicted": 21,
+          "true_positive": 11,
+          "false_positive": 10,
+          "false_negative": 129,
+          "precision_pct": 52.4,
+          "recall_pct": 7.9
+        },
+        "indirim": {
+          "actual": 116,
+          "predicted": 24,
+          "true_positive": 15,
+          "false_positive": 9,
+          "false_negative": 101,
+          "precision_pct": 62.5,
+          "recall_pct": 12.9
+        },
+        "all_alarms": {
+          "total_alarms": 45,
+          "correct_alarms": 26,
+          "false_alarms_on_sabit": 16,
+          "wrong_direction_alarms": 3,
+          "alarm_precision_pct": 57.8
+        }
+      },
+      "monitoring_plus": {
+        "threshold": 0.45,
+        "accuracy_pct": 76.57,
+        "confusion_matrix_ind_sab_zam": [
+          [
+            38,
+            77,
+            1
+          ],
+          [
+            19,
+            743,
+            32
+          ],
+          [
+            3,
+            114,
+            23
+          ]
+        ],
+        "zam": {
+          "actual": 140,
+          "predicted": 56,
+          "true_positive": 23,
+          "false_positive": 33,
+          "false_negative": 117,
+          "precision_pct": 41.1,
+          "recall_pct": 16.4
+        },
+        "indirim": {
+          "actual": 116,
+          "predicted": 60,
+          "true_positive": 38,
+          "false_positive": 22,
+          "false_negative": 78,
+          "precision_pct": 63.3,
+          "recall_pct": 32.8
+        },
+        "all_alarms": {
+          "total_alarms": 116,
+          "correct_alarms": 61,
+          "false_alarms_on_sabit": 51,
+          "wrong_direction_alarms": 4,
+          "alarm_precision_pct": 52.6
+        }
+      }
+    }
+  },
+  "motorin": {
+    "fuel_type": "motorin",
+    "test_days": 1050,
+    "date_range": "2022-11-28 -> 2026-12-04",
+    "naive_accuracy_pct": 67.9,
+    "fold_mean_auc_zam": 0.8276,
+    "fold_mean_auc_indirim": 0.8659,
+    "fold_mean_auc_avg": 0.8468,
+    "pooled_auc_zam": 0.8075,
+    "pooled_auc_indirim": 0.8364,
+    "tiers": {
+      "high_confidence": {
+        "threshold": 0.65,
+        "accuracy_pct": 70.19,
+        "confusion_matrix_ind_sab_zam": [
+          [
+            25,
+            135,
+            1
+          ],
+          [
+            11,
+            702,
+            0
+          ],
+          [
+            0,
+            166,
+            10
+          ]
+        ],
+        "zam": {
+          "actual": 176,
+          "predicted": 11,
+          "true_positive": 10,
+          "false_positive": 1,
+          "false_negative": 166,
+          "precision_pct": 90.9,
+          "recall_pct": 5.7
+        },
+        "indirim": {
+          "actual": 161,
+          "predicted": 36,
+          "true_positive": 25,
+          "false_positive": 11,
+          "false_negative": 136,
+          "precision_pct": 69.4,
+          "recall_pct": 15.5
+        },
+        "all_alarms": {
+          "total_alarms": 47,
+          "correct_alarms": 35,
+          "false_alarms_on_sabit": 11,
+          "wrong_direction_alarms": 1,
+          "alarm_precision_pct": 74.5
+        }
+      },
+      "monitoring_plus": {
+        "threshold": 0.45,
+        "accuracy_pct": 71.71,
+        "confusion_matrix_ind_sab_zam": [
+          [
+            67,
+            91,
+            3
+          ],
+          [
+            46,
+            642,
+            25
+          ],
+          [
+            1,
+            131,
+            44
+          ]
+        ],
+        "zam": {
+          "actual": 176,
+          "predicted": 72,
+          "true_positive": 44,
+          "false_positive": 28,
+          "false_negative": 132,
+          "precision_pct": 61.1,
+          "recall_pct": 25.0
+        },
+        "indirim": {
+          "actual": 161,
+          "predicted": 114,
+          "true_positive": 67,
+          "false_positive": 47,
+          "false_negative": 94,
+          "precision_pct": 58.8,
+          "recall_pct": 41.6
+        },
+        "all_alarms": {
+          "total_alarms": 186,
+          "correct_alarms": 111,
+          "false_alarms_on_sabit": 71,
+          "wrong_direction_alarms": 4,
+          "alarm_precision_pct": 59.7
+        }
+      }
+    }
+  },
+  "lpg": {
+    "fuel_type": "lpg",
+    "test_days": 1070,
+    "date_range": "2022-10-31 -> 2026-12-04",
+    "naive_accuracy_pct": 88.97,
+    "fold_mean_auc_zam": 0.8627,
+    "fold_mean_auc_indirim": 0.7977,
+    "fold_mean_auc_avg": 0.8302,
+    "pooled_auc_zam": 0.8522,
+    "pooled_auc_indirim": 0.7962,
+    "tiers": {
+      "high_confidence": {
+        "threshold": 0.3,
+        "accuracy_pct": 89.63,
+        "confusion_matrix_ind_sab_zam": [
+          [
+            0,
+            32,
+            2
+          ],
+          [
+            0,
+            947,
+            5
+          ],
+          [
+            0,
+            72,
+            12
+          ]
+        ],
+        "zam": {
+          "actual": 84,
+          "predicted": 19,
+          "true_positive": 12,
+          "false_positive": 7,
+          "false_negative": 72,
+          "precision_pct": 63.2,
+          "recall_pct": 14.3
+        },
+        "indirim": {
+          "actual": 34,
+          "predicted": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 34,
+          "precision_pct": 0.0,
+          "recall_pct": 0.0
+        },
+        "all_alarms": {
+          "total_alarms": 19,
+          "correct_alarms": 12,
+          "false_alarms_on_sabit": 5,
+          "wrong_direction_alarms": 2,
+          "alarm_precision_pct": 63.2
+        }
+      },
+      "monitoring_plus": {
+        "threshold": 0.22,
+        "accuracy_pct": 88.97,
+        "confusion_matrix_ind_sab_zam": [
+          [
+            0,
+            29,
+            5
+          ],
+          [
+            0,
+            933,
+            19
+          ],
+          [
+            1,
+            64,
+            19
+          ]
+        ],
+        "zam": {
+          "actual": 84,
+          "predicted": 43,
+          "true_positive": 19,
+          "false_positive": 24,
+          "false_negative": 65,
+          "precision_pct": 44.2,
+          "recall_pct": 22.6
+        },
+        "indirim": {
+          "actual": 34,
+          "predicted": 1,
+          "true_positive": 0,
+          "false_positive": 1,
+          "false_negative": 34,
+          "precision_pct": 0.0,
+          "recall_pct": 0.0
+        },
+        "all_alarms": {
+          "total_alarms": 44,
+          "correct_alarms": 19,
+          "false_alarms_on_sabit": 19,
+          "wrong_direction_alarms": 6,
+          "alarm_precision_pct": 43.2
+        }
+      }
+    }
+  }
+}
